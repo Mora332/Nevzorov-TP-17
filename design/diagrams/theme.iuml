@@ -1,0 +1,9 @@
+skinparam backgroundColor White
+skinparam defaultFontName Arial
+skinparam defaultFontSize 15
+skinparam shadowing false
+skinparam monochrome true
+skinparam classAttributeIconSize 0
+skinparam ArrowColor #333333
+skinparam sequenceMessageAlign center
+hide footbox

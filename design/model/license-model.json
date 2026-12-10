@@ -1,0 +1,192 @@
+{
+  "namespace": "LicenseGuide.Design",
+  "types": [
+    {
+      "name": "LicenseOption",
+      "kind": "record",
+      "stereotype": "entity",
+      "table": "license_option",
+      "fields": [
+        [
+          "Id",
+          "string",
+          "id"
+        ],
+        [
+          "Name",
+          "string",
+          "name"
+        ],
+        [
+          "AllowsCommercial",
+          "bool",
+          "allows_commercial"
+        ],
+        [
+          "AllowsModification",
+          "bool",
+          "allows_modification"
+        ],
+        [
+          "AllowsClosedSource",
+          "bool",
+          "allows_closed_source"
+        ]
+      ]
+    },
+    {
+      "name": "ILicenseTextSource",
+      "kind": "interface",
+      "stereotype": "port",
+      "methods": [
+        [
+          "GetTextAsync",
+          "Task<string>",
+          [
+            [
+              "id",
+              "string"
+            ],
+            [
+              "cancellationToken",
+              "CancellationToken"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "FtpLicenseTextSource",
+      "kind": "class",
+      "stereotype": "adapter",
+      "implements": "ILicenseTextSource",
+      "constructors": [
+        [
+          [
+            "baseUri",
+            "Uri"
+          ]
+        ]
+      ],
+      "methods": [
+        [
+          "GetTextAsync",
+          "Task<string>",
+          [
+            [
+              "id",
+              "string"
+            ],
+            [
+              "cancellationToken",
+              "CancellationToken"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "LicenseSelectionService",
+      "kind": "class",
+      "stereotype": "control",
+      "constructors": [
+        [],
+        [
+          [
+            "textSource",
+            "ILicenseTextSource"
+          ]
+        ]
+      ],
+      "methods": [
+        [
+          "Find",
+          "IReadOnlyList<LicenseOption>",
+          [
+            [
+              "commercial",
+              "bool"
+            ],
+            [
+              "modify",
+              "bool"
+            ],
+            [
+              "closedSource",
+              "bool"
+            ]
+          ]
+        ],
+        [
+          "GetTextAsync",
+          "Task<string>",
+          [
+            [
+              "id",
+              "string"
+            ],
+            [
+              "cancellationToken",
+              "CancellationToken"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "name": "LicenseEndpoint",
+      "kind": "class",
+      "stereotype": "boundary",
+      "constructors": [
+        [
+          [
+            "service",
+            "LicenseSelectionService"
+          ]
+        ]
+      ],
+      "methods": [
+        [
+          "GetTextAsync",
+          "Task<string>",
+          [
+            [
+              "id",
+              "string"
+            ],
+            [
+              "cancellationToken",
+              "CancellationToken"
+            ]
+          ]
+        ]
+      ]
+    }
+  ],
+  "relations": [
+    [
+      "LicenseEndpoint",
+      "-->",
+      "LicenseSelectionService",
+      "вызывает"
+    ],
+    [
+      "LicenseSelectionService",
+      "-->",
+      "ILicenseTextSource",
+      "запрашивает текст"
+    ],
+    [
+      "LicenseSelectionService",
+      "..>",
+      "LicenseOption",
+      "отбирает 0..*"
+    ],
+    [
+      "FtpLicenseTextSource",
+      "..|>",
+      "ILicenseTextSource",
+      ""
+    ]
+  ]
+}

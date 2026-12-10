@@ -1,0 +1,26 @@
+@startuml
+!include theme.iuml
+!pragma layout smetana
+left to right direction
+actor "Разработчик" as Developer
+actor "Администратор" as Admin
+actor "FTP-сервер" as Ftp
+rectangle "LicenseGuide-17" {
+  usecase "UC1. Открыть каталог" as UC1
+  usecase "UC2. Подобрать лицензии" as UC2
+  usecase "UC3. Сопоставить условия\nв результатах" as UC3
+  usecase "UC4. Открыть текст\nлицензии" as UC4
+  usecase "UC5. Повторить загрузку" as UC5
+  usecase "UC6. Узнать источник\nтекстов" as UC6
+  usecase "UC7. Назначить\nFTP-каталог" as UC7
+}
+Developer -- UC1
+Developer -- UC2
+Developer -- UC3
+Developer -- UC4
+Developer -- UC5
+Developer -- UC6
+UC7 -- Admin
+UC4 -- Ftp
+UC5 ..> UC4 : <<extend>>\n[сбой загрузки]
+@enduml

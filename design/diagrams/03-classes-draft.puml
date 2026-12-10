@@ -1,0 +1,13 @@
+@startuml
+!include theme.iuml
+!pragma layout smetana
+left to right direction
+hide empty members
+class LicenseEndpoint <<boundary>>
+class LicenseSelectionService <<control>>
+class LicenseOption <<entity>>
+class FtpLicenseTextSource <<adapter>>
+LicenseEndpoint --> LicenseSelectionService
+LicenseSelectionService ..> LicenseOption
+LicenseSelectionService --> FtpLicenseTextSource : запрашивает текст
+@enduml

@@ -1,0 +1,21 @@
+@startuml
+!include theme.iuml
+autonumber
+actor "Разработчик" as User
+boundary "Браузер" as UI
+boundary "LicenseEndpoint" as API
+control "LicenseSelectionService" as Service
+participant "FtpLicenseTextSource" as Source
+participant "FTP-сервер" as FTP
+User -> UI : Открыть текст MIT
+UI -> API : GET /api/licenses/MIT/text
+API -> Service : GetTextAsync(id, token)
+Service -> Service : Проверить id по каталогу
+Service -> Source : GetTextAsync(id, token)
+Source -> FTP : RETR MIT.txt
+FTP --> Source : Байты текста
+Source --> Service : Текст UTF-8
+Service --> API : Текст
+API --> UI : 200, text/plain
+UI --> User : Показать текст MIT
+@enduml

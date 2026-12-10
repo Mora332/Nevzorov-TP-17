@@ -1,0 +1,18 @@
+@startuml
+!include theme.iuml
+!pragma layout smetana
+top to bottom direction
+node "Устройство разработчика" {
+  artifact "Браузер с интерфейсом" as UI
+}
+node "Сервер веб-приложения" {
+  artifact "ASP.NET Core 9\nAPI, подбор, FTP-адаптер" as App
+  database "SQLite\nкаталог лицензий" as Db
+}
+node "Внешний файловый сервер" {
+  artifact "FTP-каталог\n<id>.txt" as Files
+}
+UI --> App : HTTPS
+App --> Db : локальный SQL
+App --> Files : пассивный FTP
+@enduml

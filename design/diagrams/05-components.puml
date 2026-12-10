@@ -1,0 +1,18 @@
+@startuml
+!include theme.iuml
+!pragma layout smetana
+top to bottom direction
+component "Веб-интерфейс" as UI
+component "HTTP API\nLicenseEndpoint" as API
+component "Подбор лицензий\nLicenseSelectionService" as Selection
+component "Каталог лицензий" as Catalog
+component "FTP-адаптер\nFtpLicenseTextSource" as Source
+database "Хранилище каталога" as Db
+component "Внешний FTP-сервер" as Ftp
+UI --> API : HTTP / JSON, текст
+API --> Selection : Find, GetTextAsync
+Selection --> Catalog : правила отбора
+Selection --> Source : ILicenseTextSource
+Catalog --> Db : SQL
+Source --> Ftp : FTP / RETR
+@enduml

@@ -1,0 +1,32 @@
+@startuml
+!include theme.iuml
+!pragma layout smetana
+hide empty members
+top to bottom direction
+skinparam nodesep 28
+skinparam ranksep 42
+class LicenseOption <<entity>> {
+  +Id : string
+  +Name : string
+  +AllowsCommercial : bool
+  +AllowsModification : bool
+  +AllowsClosedSource : bool
+}
+interface ILicenseTextSource <<port>> {
+  +GetTextAsync(id, cancellationToken) : Task<string>
+}
+class FtpLicenseTextSource <<adapter>> {
+  +GetTextAsync(id, cancellationToken) : Task<string>
+}
+class LicenseSelectionService <<control>> {
+  +Find(commercial, modify, closedSource) : IReadOnlyList<LicenseOption>
+  +GetTextAsync(id, cancellationToken) : Task<string>
+}
+class LicenseEndpoint <<boundary>> {
+  +GetTextAsync(id, cancellationToken) : Task<string>
+}
+LicenseEndpoint --> LicenseSelectionService : вызывает
+LicenseSelectionService --> ILicenseTextSource : запрашивает текст
+LicenseSelectionService ..> LicenseOption : отбирает 0..*
+FtpLicenseTextSource ..|> ILicenseTextSource
+@enduml

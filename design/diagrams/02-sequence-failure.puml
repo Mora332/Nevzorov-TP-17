@@ -1,0 +1,21 @@
+@startuml
+!include theme.iuml
+autonumber
+actor "Разработчик" as User
+boundary "Браузер" as UI
+boundary "LicenseEndpoint" as API
+control "LicenseSelectionService" as Service
+participant "FtpLicenseTextSource" as Source
+participant "FTP-сервер" as FTP
+User -> UI : Открыть текст MIT
+UI -> API : GET /api/licenses/MIT/text
+API -> Service : GetTextAsync(id, token)
+Service -> Service : Проверить id по каталогу
+Service -> Source : GetTextAsync(id, token)
+Source -> FTP : RETR MIT.txt
+FTP --> Source : 550, файл недоступен
+Source --> Service : IOException
+Service --> API : IOException
+API --> UI : 503, источник недоступен
+UI --> User : Показать ошибку и «Повторить»
+@enduml
