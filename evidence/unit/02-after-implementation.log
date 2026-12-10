@@ -1,0 +1,31 @@
+  ╨Ю╨┐╤А╨╡╨┤╨╡╨╗╨╡╨╜╨╕╨╡ ╨┐╤А╨╛╨╡╨║╤В╨╛╨▓ ╨┤╨╗╤П ╨▓╨╛╤Б╤Б╤В╨░╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П...
+  ╨Т╤Б╨╡ ╨┐╤А╨╛╨╡╨║╤В╤Л ╨╛╨▒╨╜╨╛╨▓╨╗╨╡╨╜╤Л ╨┤╨╗╤П ╨▓╨╛╤Б╤Б╤В╨░╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П.
+  LicenseGuide.Core -> C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\src\LicenseGuide.Core\bin\Release\net9.0\LicenseGuide.Core.dll
+  LicenseGuide.UnitTests -> C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\tests\LicenseGuide.UnitTests\bin\Release\net9.0\LicenseGuide.UnitTests.dll
+╨в╨╡╤Б╤В╨╛╨▓╤Л╨╣ ╨╖╨░╨┐╤Г╤Б╨║ ╨┤╨╗╤П C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\tests\LicenseGuide.UnitTests\bin\Release\net9.0\LicenseGuide.UnitTests.dll (.NETCoreApp,Version=v9.0)
+╨Ю╨▒╤Й╨╡╨╡ ╨║╨╛╨╗╨╕╤З╨╡╤Б╤В╨▓╨╛ ╤В╨╡╤Б╤В╨╛╨▓╤Л╤Е ╤Д╨░╨╣╨╗╨╛╨▓ (1), ╤Б╨╛╨╛╤В╨▓╨╡╤В╤Б╤В╨▓╤Г╤О╤Й╨╕╤Е ╤Г╨║╨░╨╖╨░╨╜╨╜╨╛╨╝╤Г ╤И╨░╨▒╨╗╨╛╨╜╤Г.
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ NoRequirementsReturnsEntireCatalog [4 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ClosedDistributionExcludesStrongCopyleft [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ClosedSourceWithoutModificationStillExcludesGpl [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ CommercialUseDoesNotChangeCatalogBecauseAllOptionsAllowIt [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨С╨╡╨╖ ╤Г╤Б╨╗╨╛╨▓╨╕╨╣ тАФ ╨▓╨╡╤Б╤М ╨║╨░╤В╨░╨╗╨╛╨│ [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨в╨╛╨╗╤М╨║╨╛ ╨║╨╛╨╝╨╝╨╡╤А╤З╨╡╤Б╨║╨╛╨╡ ╨╕╤Б╨┐╨╛╨╗╤М╨╖╨╛╨▓╨░╨╜╨╕╨╡ [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨в╨╛╨╗╤М╨║╨╛ ╨╕╨╖╨╝╨╡╨╜╨╡╨╜╨╕╨╡ ╨║╨╛╨┤╨░ [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨в╨╛╨╗╤М╨║╨╛ ╨╖╨░╨║╤А╤Л╤В╤Л╨╣ ╨╕╤Б╤Е╨╛╨┤╨╜╤Л╨╣ ╨║╨╛╨┤ [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨Т╤Б╨╡ ╤Г╤Б╨╗╨╛╨▓╨╕╤П ╨╛╨┤╨╜╨╛╨▓╤А╨╡╨╝╨╡╨╜╨╜╨╛ [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ GetTextReturnsTextFromSource [1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ GetTextRejectsUnknownIdWithoutCallingSource [3 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ null [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨┐╤Г╤Б╤В╨░╤П ╤Б╤В╤А╨╛╨║╨░ [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ╨┐╤А╨╛╨▒╨╡╨╗╤Л [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ GetTextPropagatesSourceFailure [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ GetTextWithoutConfiguredSourceIsRejected [< 1 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ GetTextPassesCancellationTokenToSource [< 1 ms]
+
+╨в╨╡╤Б╤В╨╛╨▓╤Л╨╣ ╨╖╨░╨┐╤Г╤Б╨║ ╨▓╤Л╨┐╨╛╨╗╨╜╨╡╨╜.
+╨Т╤Б╨╡╨│╨╛ ╤В╨╡╤Б╤В╨╛╨▓: 17
+     ╨Я╤А╨╛╨╣╨┤╨╡╨╜╨╛: 17
+ ╨Ю╨▒╤Й╨╡╨╡ ╨▓╤А╨╡╨╝╤П: 0,4576 ╨б╨╡╨║╤Г╨╜╨┤╤Л
+╨Т╨╜╨╕╨╝╨░╨╜╨╕╨╡! ╨Я╨╡╤А╨╡╨╖╨░╨┐╨╕╤Б╤М ╤Д╨░╨╣╨╗╨░ ╤Б ╤А╨╡╨╖╤Г╨╗╤М╤В╨░╤В╨░╨╝╨╕: C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\evidence\unit\02-after-implementation.trx
+╨д╨░╨╣╨╗ ╤А╨╡╨╖╤Г╨╗╤М╤В╨░╤В╨╛╨▓: C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\evidence\unit\02-after-implementation.trx
+╨д╨░╨╣╨╗ ╤А╨╡╨╖╤Г╨╗╤М╤В╨░╤В╨╛╨▓ ╤В╨╡╤Б╤В╨░ HTML: C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\evidence\unit\02-test-results.html

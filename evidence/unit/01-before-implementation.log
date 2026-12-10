@@ -1,0 +1,34 @@
+  LicenseGuide.Core -> C:\Тусур\Технология программирования\Nevzorov-TP-17\src\LicenseGuide.Core\bin\Release\net9.0\LicenseGuide.Core.dll
+  LicenseGuide.UnitTests -> C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UnitTests\bin\Release\net9.0\LicenseGuide.UnitTests.dll
+Test run for C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UnitTests\bin\Release\net9.0\LicenseGuide.UnitTests.dll (.NETCoreApp,Version=v9.0)
+VSTest version 17.14.1 (x64)
+
+Starting test execution, please wait...
+A total of 1 test files matched the specified pattern.
+  Failed NoRequirementsReturnsEntireCatalog [10 ms]
+  Error Message:
+   Test method LicenseGuide.UnitTests.SelectionTests.NoRequirementsReturnsEntireCatalog threw exception: 
+System.NotImplementedException: The method or operation is not implemented.
+  Stack Trace:
+      at LicenseGuide.Core.LicenseSelectionService.Find(Boolean commercial, Boolean modify, Boolean closedSource) in C:\Тусур\Технология программирования\Nevzorov-TP-17\src\LicenseGuide.Core\LicenseSelectionService.cs:line 7
+   at LicenseGuide.UnitTests.SelectionTests.NoRequirementsReturnsEntireCatalog() in C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UnitTests\SelectionTests.cs:line 14
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+  Failed ClosedDistributionExcludesStrongCopyleft [< 1 ms]
+  Error Message:
+   Test method LicenseGuide.UnitTests.SelectionTests.ClosedDistributionExcludesStrongCopyleft threw exception: 
+System.NotImplementedException: The method or operation is not implemented.
+  Stack Trace:
+      at LicenseGuide.Core.LicenseSelectionService.Find(Boolean commercial, Boolean modify, Boolean closedSource) in C:\Тусур\Технология программирования\Nevzorov-TP-17\src\LicenseGuide.Core\LicenseSelectionService.cs:line 7
+   at LicenseGuide.UnitTests.SelectionTests.ClosedDistributionExcludesStrongCopyleft() in C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UnitTests\SelectionTests.cs:line 22
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+
+
+Total tests: 2
+     Failed: 2
+Test Run Failed.
+ Total time: 0,5143 Seconds
+Html test results file : C:\Users\iuiuiui\AppData\Local\Temp\tusur-licenseguide-runner\01-before-implementation.html
+Results File: C:\Users\iuiuiui\AppData\Local\Temp\tusur-licenseguide-runner\01-before-implementation.trx
