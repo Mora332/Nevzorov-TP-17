@@ -1,0 +1,16 @@
+# Файлы Visual Studio
+.vs/
+*.user
+*.suo
+
+# Артефакты сборки .NET
+[Bb]in/
+[Oo]bj/
+TestResults/
+
+# Кэш Python
+__pycache__/
+*.pyc
+
+# Временные файлы Office
+~$*
