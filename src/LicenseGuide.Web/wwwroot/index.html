@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Подбор лицензий</title>
+<script src="/app.js" defer></script>
+</head>
+<body>
+<h1>Подбор лицензий</h1>
+<form id="criteria">
+<fieldset>
+<legend>Условия проекта</legend>
+<label><input id="commercial" type="checkbox"> Коммерческое использование</label><br>
+<label><input id="modify" type="checkbox"> Изменение кода библиотеки</label><br>
+<label><input id="closedSource" type="checkbox"> Сохранение исходного кода производной работы закрытым</label>
+</fieldset>
+<button type="submit">Подобрать лицензии</button>
+</form>
+<section id="output">
+<div id="selection">
+<h2 id="output-title" tabindex="-1">Результаты подбора</h2>
+<p id="status" role="status">Запустите подбор. Без выбранных условий появятся все лицензии каталога.</p>
+<ul id="results"></ul>
+</div>
+<div id="detail" hidden>
+<button type="button" id="back">← К результатам</button>
+<h2 id="license-heading" tabindex="-1"></h2>
+<p id="origin"></p>
+<div id="issue" role="alert" hidden></div>
+<button type="button" id="retry" hidden>Повторить загрузку</button>
+<pre id="license-text" hidden></pre>
+</div>
+</section>
+<footer><p id="source-mode" role="status"></p></footer>
+</body>
+</html>

@@ -1,0 +1,62 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="8e113670-fc46-45de-90c3-18025a3935d2" name="iuiuiui@DESKTOP-CHO4QNC 2026-12-10 15:53:08" runUser="DESKTOP-CHO4QNC\iuiuiui" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T15:53:08.7905645+07:00" queuing="2026-12-10T15:53:08.7905649+07:00" start="2026-12-10T15:53:04.3516978+07:00" finish="2026-12-10T15:53:13.1844546+07:00" />
+  <TestSettings name="default" id="dc5925aa-72e6-4bac-be37-4b2b6d3d9785">
+    <Deployment runDeploymentRoot="iuiuiui_DESKTOP-CHO4QNC_2026-12-10_15_53_08" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="ee4f44b9-475c-4f1f-a6f0-33746ebb194d" testId="5e9e1088-a41b-cfc1-f4d2-a385d3ccdfab" testName="PageLoadsInDemoMode" computerName="DESKTOP-CHO4QNC" duration="00:00:00.7215205" startTime="2026-12-10T15:53:04.7233653+07:00" endTime="2026-12-10T15:53:08.7544529+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="ee4f44b9-475c-4f1f-a6f0-33746ebb194d" />
+    <UnitTestResult executionId="c34a0295-5878-46c3-b5fc-ecadeb2e16a8" testId="c8eba60a-66be-7098-de90-00729c4469a9" testName="NoCriteriaShowsEntireCatalog" computerName="DESKTOP-CHO4QNC" duration="00:00:00.7232107" startTime="2026-12-10T15:53:08.7703823+07:00" endTime="2026-12-10T15:53:09.4939286+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c34a0295-5878-46c3-b5fc-ecadeb2e16a8" />
+    <UnitTestResult executionId="a48420f3-bbde-4e79-b7fe-933ad5261c11" testId="aae2e3a4-db0e-2f8c-0642-66324b8f8eab" testName="TextLoadFailureShowsIssueAndRetry" computerName="DESKTOP-CHO4QNC" duration="00:00:00.6576497" startTime="2026-12-10T15:53:11.7462628+07:00" endTime="2026-12-10T15:53:12.4041472+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a48420f3-bbde-4e79-b7fe-933ad5261c11" />
+    <UnitTestResult executionId="e367d9fa-d834-49bf-b2bd-9cfb1840f6e3" testId="ac17bc35-88a2-08b2-ff47-0e2a7b0d6562" testName="ClosedSourceFilterExcludesGpl" computerName="DESKTOP-CHO4QNC" duration="00:00:00.7318181" startTime="2026-12-10T15:53:09.4942027+07:00" endTime="2026-12-10T15:53:10.2261640+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e367d9fa-d834-49bf-b2bd-9cfb1840f6e3" />
+    <UnitTestResult executionId="c29480da-f17c-4e5c-8181-fa22f282f1dc" testId="2ea1bb8e-9205-22b8-b16b-b49e3e00929a" testName="UnknownLicenseTextRequestReturnsNotFound" computerName="DESKTOP-CHO4QNC" duration="00:00:00.5375986" startTime="2026-12-10T15:53:12.4042030+07:00" endTime="2026-12-10T15:53:13.1402998+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c29480da-f17c-4e5c-8181-fa22f282f1dc" />
+    <UnitTestResult executionId="a710b105-fae9-4d41-b93a-69250d94af45" testId="ef8f4677-7ab1-b8bc-fa72-04f961c67dcb" testName="AllProjectConditionsKeepOnlyPermissiveLicenses" computerName="DESKTOP-CHO4QNC" duration="00:00:00.7491940" startTime="2026-12-10T15:53:10.2263758+07:00" endTime="2026-12-10T15:53:10.9757206+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="a710b105-fae9-4d41-b93a-69250d94af45" />
+    <UnitTestResult executionId="e6b2647a-91b0-4b8a-9142-1d48f1f13b6d" testId="7b359c05-dba6-e085-8370-f7f25428d5d4" testName="LicenseTextOpensAndBackReturnsToResults" computerName="DESKTOP-CHO4QNC" duration="00:00:00.7702229" startTime="2026-12-10T15:53:10.9757872+07:00" endTime="2026-12-10T15:53:11.7461645+07:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e6b2647a-91b0-4b8a-9142-1d48f1f13b6d" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="NoCriteriaShowsEntireCatalog" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="c8eba60a-66be-7098-de90-00729c4469a9">
+      <Execution id="c34a0295-5878-46c3-b5fc-ecadeb2e16a8" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="NoCriteriaShowsEntireCatalog" />
+    </UnitTest>
+    <UnitTest name="ClosedSourceFilterExcludesGpl" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="ac17bc35-88a2-08b2-ff47-0e2a7b0d6562">
+      <Execution id="e367d9fa-d834-49bf-b2bd-9cfb1840f6e3" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="ClosedSourceFilterExcludesGpl" />
+    </UnitTest>
+    <UnitTest name="LicenseTextOpensAndBackReturnsToResults" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="7b359c05-dba6-e085-8370-f7f25428d5d4">
+      <Execution id="e6b2647a-91b0-4b8a-9142-1d48f1f13b6d" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="LicenseTextOpensAndBackReturnsToResults" />
+    </UnitTest>
+    <UnitTest name="PageLoadsInDemoMode" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="5e9e1088-a41b-cfc1-f4d2-a385d3ccdfab">
+      <Execution id="ee4f44b9-475c-4f1f-a6f0-33746ebb194d" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="PageLoadsInDemoMode" />
+    </UnitTest>
+    <UnitTest name="UnknownLicenseTextRequestReturnsNotFound" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="2ea1bb8e-9205-22b8-b16b-b49e3e00929a">
+      <Execution id="c29480da-f17c-4e5c-8181-fa22f282f1dc" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="UnknownLicenseTextRequestReturnsNotFound" />
+    </UnitTest>
+    <UnitTest name="TextLoadFailureShowsIssueAndRetry" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="aae2e3a4-db0e-2f8c-0642-66324b8f8eab">
+      <Execution id="a48420f3-bbde-4e79-b7fe-933ad5261c11" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="TextLoadFailureShowsIssueAndRetry" />
+    </UnitTest>
+    <UnitTest name="AllProjectConditionsKeepOnlyPermissiveLicenses" storage="c:\тусур\технология программирования\nevzorov-tp-17\tests\licenseguide.uitests\bin\release\net9.0\licenseguide.uitests.dll" id="ef8f4677-7ab1-b8bc-fa72-04f961c67dcb">
+      <Execution id="a710b105-fae9-4d41-b93a-69250d94af45" />
+      <TestMethod codeBase="C:\Тусур\Технология программирования\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll" adapterTypeName="executor://mstestadapter/v2" className="LicenseGuide.UiTests.LicenseGuideUiTests" name="AllProjectConditionsKeepOnlyPermissiveLicenses" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="5e9e1088-a41b-cfc1-f4d2-a385d3ccdfab" executionId="ee4f44b9-475c-4f1f-a6f0-33746ebb194d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c8eba60a-66be-7098-de90-00729c4469a9" executionId="c34a0295-5878-46c3-b5fc-ecadeb2e16a8" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="aae2e3a4-db0e-2f8c-0642-66324b8f8eab" executionId="a48420f3-bbde-4e79-b7fe-933ad5261c11" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ac17bc35-88a2-08b2-ff47-0e2a7b0d6562" executionId="e367d9fa-d834-49bf-b2bd-9cfb1840f6e3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="2ea1bb8e-9205-22b8-b16b-b49e3e00929a" executionId="c29480da-f17c-4e5c-8181-fa22f282f1dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ef8f4677-7ab1-b8bc-fa72-04f961c67dcb" executionId="a710b105-fae9-4d41-b93a-69250d94af45" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7b359c05-dba6-e085-8370-f7f25428d5d4" executionId="e6b2647a-91b0-4b8a-9142-1d48f1f13b6d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Список результатов" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Все загруженные результаты" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="7" executed="7" passed="7" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+  </ResultSummary>
+</TestRun>

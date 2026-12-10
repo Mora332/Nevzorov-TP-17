@@ -1,0 +1,20 @@
+  ╨Ю╨┐╤А╨╡╨┤╨╡╨╗╨╡╨╜╨╕╨╡ ╨┐╤А╨╛╨╡╨║╤В╨╛╨▓ ╨┤╨╗╤П ╨▓╨╛╤Б╤Б╤В╨░╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П...
+  ╨Т╤Б╨╡ ╨┐╤А╨╛╨╡╨║╤В╤Л ╨╛╨▒╨╜╨╛╨▓╨╗╨╡╨╜╤Л ╨┤╨╗╤П ╨▓╨╛╤Б╤Б╤В╨░╨╜╨╛╨▓╨╗╨╡╨╜╨╕╤П.
+  LicenseGuide.UiTests -> C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll
+╨в╨╡╤Б╤В╨╛╨▓╤Л╨╣ ╨╖╨░╨┐╤Г╤Б╨║ ╨┤╨╗╤П C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\tests\LicenseGuide.UiTests\bin\Release\net9.0\LicenseGuide.UiTests.dll (.NETCoreApp,Version=v9.0)
+╨Ю╨▒╤Й╨╡╨╡ ╨║╨╛╨╗╨╕╤З╨╡╤Б╤В╨▓╨╛ ╤В╨╡╤Б╤В╨╛╨▓╤Л╤Е ╤Д╨░╨╣╨╗╨╛╨▓ (1), ╤Б╨╛╨╛╤В╨▓╨╡╤В╤Б╤В╨▓╤Г╤О╤Й╨╕╤Е ╤Г╨║╨░╨╖╨░╨╜╨╜╨╛╨╝╤Г ╤И╨░╨▒╨╗╨╛╨╜╤Г.
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ PageLoadsInDemoMode [721 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ NoCriteriaShowsEntireCatalog [723 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ ClosedSourceFilterExcludesGpl [731 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ AllProjectConditionsKeepOnlyPermissiveLicenses [749 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ LicenseTextOpensAndBackReturnsToResults [770 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ TextLoadFailureShowsIssueAndRetry [657 ms]
+  ╨Я╤А╨╛╨╣╨┤╨╡╨╜ UnknownLicenseTextRequestReturnsNotFound [537 ms]
+
+╨в╨╡╤Б╤В╨╛╨▓╤Л╨╣ ╨╖╨░╨┐╤Г╤Б╨║ ╨▓╤Л╨┐╨╛╨╗╨╜╨╡╨╜.
+╨Т╤Б╨╡╨│╨╛ ╤В╨╡╤Б╤В╨╛╨▓: 7
+     ╨Я╤А╨╛╨╣╨┤╨╡╨╜╨╛: 7
+ ╨Ю╨▒╤Й╨╡╨╡ ╨▓╤А╨╡╨╝╤П: 8,7902 ╨б╨╡╨║╤Г╨╜╨┤╤Л
+╨Т╨╜╨╕╨╝╨░╨╜╨╕╨╡! ╨Я╨╡╤А╨╡╨╖╨░╨┐╨╕╤Б╤М ╤Д╨░╨╣╨╗╨░ ╤Б ╤А╨╡╨╖╤Г╨╗╤М╤В╨░╤В╨░╨╝╨╕: C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\evidence\ui\07-test-results.trx
+╨д╨░╨╣╨╗ ╤А╨╡╨╖╤Г╨╗╤М╤В╨░╤В╨╛╨▓: C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\evidence\ui\07-test-results.trx
+╨д╨░╨╣╨╗ ╤А╨╡╨╖╤Г╨╗╤М╤В╨░╤В╨╛╨▓ ╤В╨╡╤Б╤В╨░ HTML: C:\╨в╤Г╤Б╤Г╤А\╨в╨╡╤Е╨╜╨╛╨╗╨╛╨│╨╕╤П ╨┐╤А╨╛╨│╤А╨░╨╝╨╝╨╕╤А╨╛╨▓╨░╨╜╨╕╤П\Nevzorov-TP-17\evidence\ui\07-test-results.html
